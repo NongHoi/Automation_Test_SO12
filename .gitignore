@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache & pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated reports & screenshots
+reports/
+*.png
+*.html
+*.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
